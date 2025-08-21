@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`should match render from before 1`] = `
+<div
+  className="AppHeader-container"
+>
+  <div
+    className="AppHeader-subcontainer"
+  >
+    <div
+      className="AppHeader-link"
+    >
+      Open LDAP Search
+    </div>
+    <div
+      className="AppHeader-link"
+    >
+      <a
+        href="/"
+      >
+        Homepage
+      </a>
+    </div>
+    <div
+      className="AppHeader-link"
+    >
+      <a
+        href="/opensearch"
+      >
+        Opensearch
+      </a>
+    </div>
+  </div>
+</div>
+`;

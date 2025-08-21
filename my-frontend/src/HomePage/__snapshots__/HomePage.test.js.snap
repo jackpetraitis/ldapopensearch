@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`should match render from before 1`] = `
+<div
+  className="App"
+>
+  <header
+    className="App-header"
+  >
+    <img
+      alt="logo"
+      className="App-logos"
+      src="logo.svg"
+    />
+    <img
+      alt="node"
+      className="App-logos"
+      src="node.svg"
+    />
+    <em>
+      This app written by Jack Petraitis
+    </em>
+    <em>
+      Uses ReactJS and NodeJs
+    </em>
+    <h2>
+      App Explanation...
+    </h2> 
+    <h2>
+      Problems that arose...
+    </h2>
+    <div
+      className="AppExplanation"
+    >
+      Throughout this assignment I tackled many problems. Many common ones that I had seen before and could fix quickly, such as cors. There were some that I was a bit more perplexed on and would have cost me more time had I not made certain key breakthroughs, whether by noticing a small mistake or correcting my code's configuration after reading the manual. There was one issue I could never surmount, and that was my inability to get data back from .
+    </div>
+  </header>
+</div>
+`;

@@ -1,0 +1,89 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`should match render from before 1`] = `
+<div
+  className="OpenSearch-container"
+>
+  <div
+    className="Utility-container"
+  >
+    <h1>
+      Search LDAP
+    </h1>
+    <div
+      className="searchTerms-SearchBox"
+    >
+      <label
+        htmlFor="uidBox"
+      >
+        Uid:
+      </label>
+      <input
+        name="uidBox"
+        onChange={[Function]}
+        type="text"
+        value=""
+      />
+    </div>
+    <div
+      className="bottomRight-SearchBox"
+    >
+      <button
+        className="searchButton"
+        onClick={[Function]}
+        type="submit"
+      >
+        Submit
+      </button>
+    </div>
+  </div>
+  <div
+    className="OpenSearch-search-results"
+  >
+    <div
+      className="Results-BorderBox"
+    >
+      <p>
+        <label>
+          Distinguished Name:
+        </label>
+        <span>
+          
+        </span>
+      </p>
+      <p>
+        <label>
+          Canonical Name:
+        </label>
+        <span>
+          
+        </span>
+      </p>
+      <p>
+        <label>
+          Surname:
+        </label>
+        <span>
+          
+        </span>
+      </p>
+      <p>
+        <label>
+          Telephone Number:
+        </label>
+        <span>
+          
+        </span>
+      </p>
+      <p>
+        <label>
+          Mail:
+        </label>
+        <span>
+          
+        </span>
+      </p>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,40 @@
+{
+	"info": {
+		"_postman_id": "60bdf38f-d718-4e24-bad7-ad2a1d9babfb",
+		"name": "Identity Collection",
+		"description": "Postman collection for the API backend to the IAM project",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "TestSearchToLDAP",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Access-Con",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "https://api.wildwildweb.page/search/test",
+					"protocol": "https",
+					"host": [
+						"api",
+						"wildwildweb",
+						"page"
+					],
+					"path": [
+						"search",
+						"test"
+					]
+				},
+				"description": "Tests to make sure the search for uid works"
+			},
+			"response": []
+		}
+	],
+	"protocolProfileBehavior": {}
+}
